@@ -1,8 +1,6 @@
 import clsx from 'clsx';
-import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 import styles from '../css/pages/index.module.scss';
 import { motion } from 'framer-motion';
@@ -29,13 +27,13 @@ function HomepageHeader() {
                     />
                 </Heading>
                 <p className="hero__subtitle">{siteConfig.tagline}</p>
-                <div className={styles.buttons}>
+                {/*<div className={styles.buttons}>
                     <Link
                         className="button button--secondary button--lg"
                         to="/introduction">
                         来自本站作者的一些话
                     </Link>
-                </div>
+                </div>*/}
             </div>
         </header>
     );

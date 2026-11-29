@@ -37,8 +37,7 @@ const config: Config = {
                 path: 'sawdust',
                 routeBasePath: 'sawdust',
                 sidebarPath: './sidebarsSawdust.ts',
-                editUrl:
-                    'https://github.com/AsMuin/AsMuin_WebSite/tree/main'
+                editUrl: 'https://github.com/AsMuin/AsMuin_WebSite/tree/main'
             }
         ]
     ],
@@ -87,7 +86,7 @@ const config: Config = {
                 src: 'img/logo.svg'
             },
             items: [
-                { to: '/introduction', label: '介绍', position: 'left' },
+                // { to: '/introduction', label: '介绍', position: 'left' },
                 {
                     type: 'docSidebar',
                     sidebarId: 'tutorialSidebar',
